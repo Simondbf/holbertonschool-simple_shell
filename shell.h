@@ -10,6 +10,7 @@ int ppid(void);
 /* pid_max.c*/
 int pid_max(void);
 
-
+/*av.c*/
+int arg_str(char **av);
 
 #endif
