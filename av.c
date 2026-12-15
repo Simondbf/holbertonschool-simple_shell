@@ -9,12 +9,12 @@
  * Return: 0
  */
 
-int arg_str(int ac __attribute__((unused)), char **av)
+int arg_str(char **av)
 {
 	int i = 1;
 
 	for (; av[i] != NULL; i++)
-		printf("%s", av[i]);
+		printf("%s\n", av[i]);
 
 	return (0);
 }
