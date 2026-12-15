@@ -1,5 +1,6 @@
-#include <stdio.h>
+#include <fcntl.h>
 #include <unistd.h>
+#include <string.h>
 #include "shell.h"
 
 /**
@@ -9,25 +10,13 @@
 
 int ppid(void)
 {
-
-	printf("PPID: %d\n", ppid);
-
-	return (ppid);
-}
-
-#include <fcntl.h>
-#include <unistd.h>
-#include <string.h>
-
-int main (void)
-{
 	char buffer[1024];
 	int file;
 	ssize_t readfile;
 	char *ppidsearch;
 	int i;
 
-	file = open("/proc/self/status",O_RDONLY);
+	file = open("/proc/self/status", O_RDONLY);
 	if (file == -1)
 	{
 		printf("File not found\n");
