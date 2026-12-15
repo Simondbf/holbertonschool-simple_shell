@@ -37,7 +37,7 @@ int main (void)
 		printf("File not found\n");
 		return (-1);
 	}
-    readpidmax = read(file, buffer, 32);
+    readpidmax = read(file, buffer, 32 - 1);
     buffer[readpidmax] = '\0';
     printf("PID_MAX: %s", buffer);
     return (0);
