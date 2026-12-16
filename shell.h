@@ -16,6 +16,8 @@ int arg_str(char **av);
 /*read_input.c*/
 int read_input(void);
 
+/*str_in_tab.c*/
+char **strtowa(const char *str);
 
 
 #endif
