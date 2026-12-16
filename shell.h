@@ -19,5 +19,7 @@ int read_input(void);
 /*str_in_tab.c*/
 char **strtowa(const char *str);
 
+/*free_array.c*/
+void free_array(char **array);
 
 #endif
